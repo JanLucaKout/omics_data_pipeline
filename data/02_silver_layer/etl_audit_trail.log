@@ -1,0 +1,13 @@
+2026-03-25 08:54:41,722 - INFO - Starte Metadaten-Transformation von: data/bronze_layer/clinical_metadata_raw.csv
+2026-03-25 08:57:05,718 - INFO - Starte Metadaten-Transformation von: data/bronze_layer/clinical_metadata_raw.csv
+2026-03-25 08:57:05,908 - INFO - Metadaten bereinigt. Zeilen vorher: 100, nachher: 100
+2026-03-25 08:57:05,909 - INFO - Gespeichert unter: data/silver_layer/clinical_metadata_clean.parquet
+2026-03-25 08:57:05,909 - INFO - Starte RNA-Seq-Transformation von: data/bronze_layer/rnaseq_counts_raw.csv
+2026-03-25 08:57:06,300 - INFO - RNA-Seq gefiltert. Gene vorher: 5000, nachher: 5000
+2026-03-25 08:57:06,301 - INFO - Gespeichert unter: data/silver_layer/rnaseq_counts_clean.parquet
+2026-03-25 09:06:58,669 - INFO - Starte Metadaten-Transformation von: data/bronze_layer/clinical_metadata_raw.csv
+2026-03-25 09:06:58,804 - INFO - Metadaten bereinigt. Zeilen vorher: 100, nachher: 100
+2026-03-25 09:06:58,805 - INFO - Gespeichert unter: data/silver_layer/clinical_metadata_clean.parquet
+2026-03-25 09:06:58,805 - INFO - Starte RNA-Seq-Transformation von: data/bronze_layer/rnaseq_counts_raw.csv
+2026-03-25 09:06:59,122 - INFO - RNA-Seq gefiltert. Gene vorher: 5000, nachher: 5000
+2026-03-25 09:06:59,122 - INFO - Gespeichert unter: data/silver_layer/rnaseq_counts_clean.parquet
